@@ -31,8 +31,8 @@ app.post('/generate', async (req, res) => {
             generatedCode = response.choices.message.content;
         } else {
             const response = await aiGoogle.models.generateContent({
-                model: 'gemini-2.5-flash',
-                contents: `${SYSTEM_PROMPT}\n\nUser request: ${prompt}`,
+                model: 'gemini-2.0-flash',
+                contents: `${SYSTEM_PROMPT}\n\nUser request: ${prompt}`
             });
             generatedCode = response.text;
         }
